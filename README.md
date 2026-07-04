@@ -31,12 +31,15 @@ Please select the difficulty level:
 Enter your choice: 2
 
 Great! You have selected the Medium difficulty level.
+
 Let's start the game!
 
 Enter your guess: 50
+
 Incorrect! The number is less than 50.
 
 Enter your guess: 25
+
 Incorrect! The number is greater than 25.
 
 Enter your guess: 35
