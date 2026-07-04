@@ -1,7 +1,7 @@
 # randomno.go
 Build a simple number guessing game where the computer randomly selects a number and the user has to guess it. The user will be given a limited number of chances to guess the number. If the user guesses the number correctly, the game will end, and the user will win. Otherwise, the game will continue until the user runs out of chances.
 
-Requirements
+Requirements:
 It is a CLI-based game, so you need to use the command line to interact with the game. The game should work as follows:
 
 When the game starts, it should display a welcome message along with the rules of the game.
